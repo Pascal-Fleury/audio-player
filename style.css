@@ -1,0 +1,74 @@
+body {
+  background-color: #444;
+  color: #fff;
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+.album-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.audio-card {
+  background-color: #111;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+.audio-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.audio-title {
+  white-space: nowrap;
+  overflow: hidden;
+  box-sizing: border-box;
+  border-left: 4px solid #f60;
+  padding-left: 10px;
+  margin-bottom: 10px;
+}
+
+.audio-title span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll-title 10s linear infinite;
+}
+
+@keyframes scroll-title {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+.audio-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+audio {
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  outline: none;
+  border-radius: 8px;
+}
+
+.download-btn {
+  background-color: #f60;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.download-btn:hover {
+  background-color: #ff8000;
+}
